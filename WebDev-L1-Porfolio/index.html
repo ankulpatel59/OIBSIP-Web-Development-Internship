@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankul Patel - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Ankul<span>.Dev</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hello">Hello, I'm</p>
+      <h1>Ankul Patel</h1>
+      <h2>I'm a <span id="typing"></span></h2>
+      <p class="desc">Web Developer from Naya Raipur, Chhattisgarh. I build beautiful, responsive websites and love learning new technologies.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn-outline">Hire Me</a>
+      </div>
+      <div class="social">
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+        <a href="https://instagram.com/" target="_blank">Instagram</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Ankul Patel">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+      <p>I'm a B.Tech student and Web Development Intern at <b>Oasis Infobyte</b>. I have experience in HTML, CSS, JavaScript, Python and MongoDB. My goal is to become a Full Stack Developer.</p>
+      <div class="about-info">
+        <p><b>Name:</b> Ankul Patel</p>
+        <p><b>Location:</b> Naya Raipur, Chhattisgarh</p>
+        <p><b>Email:</b> ankulpatel@gmail.com</p>
+        <p><b>Internship:</b> Oasis Infobyte - Web Development</p>
+      </div>
+      <a href="#" class="btn" onclick="downloadCV()">Download CV</a>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+      <div class="skill"><span>HTML</span><div class="bar"><div class="fill" style="width:90%">90%</div></div></div>
+      <div class="skill"><span>CSS</span><div class="bar"><div class="fill" style="width:85%">85%</div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="bar"><div class="fill" style="width:75%">75%</div></div></div>
+      <div class="skill"><span>Python</span><div class="bar"><div class="fill" style="width:80%">80%</div></div></div>
+      <div class="skill"><span>MongoDB</span><div class="bar"><div class="fill" style="width:70%">70%</div></div></div>
+      <div class="skill"><span>Git & GitHub</span><div class="bar"><div class="fill" style="width:80%">80%</div></div></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-cards">
+      <div class="p-card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400" alt="Project 1">
+        <h3>FreshBrew Landing Page</h3>
+        <p>Responsive landing page for coffee shop. OIBSIP Task 1.</p>
+        <p class="tech">HTML • CSS • JS</p>
+        <a href="#" class="link">View Project →</a>
+      </div>
+      <div class="p-card">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400" alt="Project 2">
+        <h3>CodeHub - GitHub Clone</h3>
+        <p>Full Stack GitHub clone with Python, MongoDB & Llama AI.</p>
+        <p class="tech">Python • MongoDB • Llama</p>
+        <a href="#" class="link">View Project →</a>
+      </div>
+      <div class="p-card">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=400" alt="Project 3">
+        <h3>To-Do App</h3>
+        <p>Task manager app with add, delete and complete features.</p>
+        <p class="tech">HTML • CSS • JS</p>
+        <a href="#" class="link">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a project in mind? Let's talk!</p>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="contactMsg"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Ankul Patel | Made with ❤️ | OIBSIP WebDev L1 Task 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

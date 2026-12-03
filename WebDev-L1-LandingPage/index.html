@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBrew - Best Coffee In Town</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Fresh<span>Brew</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn">Order Now</button>
+      <div class="menu-btn" id="menuBtn">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Start Your Day With<br>Perfect <span>Coffee</span></h1>
+      <p>Freshly brewed coffee made with love, from premium beans sourced from around the world.</p>
+      <div class="hero-buttons">
+        <button class="btn">Explore Menu</button>
+        <button class="btn-outline">Watch Video</button>
+      </div>
+      <div class="stats">
+        <div><h3>50+</h3><p>Menu Items</p></div>
+        <div><h3>10k+</h3><p>Happy Customers</p></div>
+        <div><h3>4.9★</h3><p>Rating</p></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="Coffee">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2>Why Choose Us?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>☕ Premium Beans</h3>
+        <p>We use 100% Arabica beans imported from Brazil and Colombia.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Fast Delivery</h3>
+        <p>Hot coffee delivered to your door in under 30 minutes.</p>
+      </div>
+      <div class="card">
+        <h3>💰 Best Price</h3>
+        <p>Premium taste at affordable price, starting only ₹99.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <h2>Our Popular Menu</h2>
+    <div class="menu-cards">
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400" alt="Latte">
+        <h3>Caffe Latte</h3>
+        <p>Smooth espresso with steamed milk</p>
+        <div class="price"><span>₹149</span><button onclick="addToCart('Caffe Latte')">Add +</button></div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=400" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+        <p>Espresso, steamed milk and foam</p>
+        <div class="price"><span>₹129</span><button onclick="addToCart('Cappuccino')">Add +</button></div>
+      </div>
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p>Iced coffee with vanilla flavour</p>
+        <div class="price"><span>₹179</span><button onclick="addToCart('Cold Coffee')">Add +</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER -->
+  <section class="contact" id="contact">
+    <h2>Get 20% Off On Your First Order!</h2>
+    <p>Enter your email to get your coupon code</p>
+    <form id="emailForm">
+      <input type="email" id="emailInput" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Get Coupon</button>
+    </form>
+    <p id="msg"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 FreshBrew | Made by Ankul Patel | OIBSIP WebDev L1 Task 1</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

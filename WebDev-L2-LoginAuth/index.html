@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Auth - Ankul Patel | OIBSIP L2 Task 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ AUTH SCREEN (Login / Register) ============ -->
+  <div id="authScreen" class="auth-container">
+    <div class="auth-box">
+      <h1>🔐 OasisAuth</h1>
+      <p class="subtitle">OIBSIP WebDev L2 Task 4 | Secure Login System</p>
+
+      <!-- TABS -->
+      <div class="tabs">
+        <button id="loginTab" class="tab active" onclick="showLogin()">Login</button>
+        <button id="registerTab" class="tab" onclick="showRegister()">Register</button>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" onsubmit="handleLogin(event)">
+        <label>Email</label>
+        <input type="email" id="loginEmail" placeholder="Enter your email">
+        <p class="error" id="loginEmailError"></p>
+
+        <label>Password</label>
+        <div class="pass-wrap">
+          <input type="password" id="loginPassword" placeholder="Enter your password">
+          <span class="eye" onclick="togglePassword('loginPassword', this)">👁️</span>
+        </div>
+        <p class="error" id="loginPassError"></p>
+
+        <div class="remember">
+          <label><input type="checkbox" id="rememberMe"> Remember Me</label>
+          <a href="#" onclick="forgotPassword(event)">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="main-btn">Login →</button>
+        <p class="success" id="loginSuccess"></p>
+        <p class="demo">Demo Account: <b>demo@oasis.com / Demo123</b><br><button type="button" class="fill-btn" onclick="fillDemo()">Fill Demo Login</button></p>
+      </form>
+
+      <!-- REGISTER FORM -->
+      <form id="registerForm" onsubmit="handleRegister(event)" style="display:none;">
+        <label>Full Name</label>
+        <input type="text" id="regName" placeholder="e.g. Ankul Patel">
+        <p class="error" id="regNameError"></p>
+
+        <label>Email</label>
+        <input type="email" id="regEmail" placeholder="Enter your email">
+        <p class="error" id="regEmailError"></p>
+
+        <label>Password</label>
+        <div class="pass-wrap">
+          <input type="password" id="regPassword" placeholder="Min 8 chars, 1 Upper, 1 Number" oninput="checkStrength()">
+          <span class="eye" onclick="togglePassword('regPassword', this)">👁️</span>
+        </div>
+        <!-- PASSWORD STRENGTH METER -->
+        <div class="strength-bar"><div id="strengthFill"></div></div>
+        <p id="strengthText"></p>
+        <p class="error" id="regPassError"></p>
+
+        <label>Confirm Password</label>
+        <div class="pass-wrap">
+          <input type="password" id="regConfirm" placeholder="Re-enter password">
+          <span class="eye" onclick="togglePassword('regConfirm', this)">👁️</span>
+        </div>
+        <p class="error" id="regConfirmError"></p>
+
+        <label><input type="checkbox" id="agreeTerms"> I agree to Terms & Conditions</label>
+        <p class="error" id="termsError"></p>
+
+        <button type="submit" class="main-btn">Register →</button>
+        <p class="success" id="regSuccess"></p>
+      </form>
+
+      <p class="footer">Made by Ankul Patel | Passwords are Hashed & Stored Securely</p>
+    </div>
+  </div>
+
+  <!-- ============ PROTECTED DASHBOARD (After Login) ============ -->
+  <div id="dashboard" class="dashboard" style="display:none;">
+    <nav>
+      <div class="logo">🔐 OasisAuth</div>
+      <button onclick="handleLogout()">Logout 🚪</button>
+    </nav>
+    <div class="dash-content">
+      <h1>Welcome, <span id="userName"></span>! 🎉</h1>
+      <p class="dash-sub">You have successfully logged in. This is a <b>Protected Page</b> - Only logged-in users can see this!</p>
+
+      <div class="user-card">
+        <div class="avatar" id="userAvatar">A</div>
+        <div>
+          <h3 id="userFullName"></h3>
+          <p id="userEmail"></p>
+          <p>Member Since: <span id="userSince"></span></p>
+          <p>Login Time: <span id="loginTime"></span></p>
+        </div>
+      </div>
+
+      <div class="dash-grid">
+        <div class="dash-card"><h3>📝 My Tasks</h3><p>12 Pending</p><button>View Tasks</button></div>
+        <div class="dash-card"><h3>🚀 My Projects</h3><p>5 Completed</p><button>View Projects</button></div>
+        <div class="dash-card"><h3>🏆 OIBSIP Progress</h3><p>Level 2 Complete!</p><button>View Progress</button></div>
+      </div>
+
+      <div class="secure-note">🔒 <b>Secured Page:</b> If you logout and refresh, you will go back to Login page. Your session is protected!</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

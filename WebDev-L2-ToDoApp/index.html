@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Web App - Ankul Patel | OIBSIP L2 Task 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 My To-Do App</h1>
+    <p class="subtitle">OIBSIP WebDev L2 Task 3 | Ankul Patel</p>
+
+    <!-- ADD TASK FORM -->
+    <div class="add-box">
+      <input type="text" id="titleInput" placeholder="Task Title... e.g. Complete OIBSIP Task">
+      <textarea id="descInput" placeholder="Task Description (optional)..."></textarea>
+      <div class="row">
+        <input type="date" id="dateInput">
+        <input type="time" id="timeInput">
+        <select id="priorityInput">
+          <option value="Low">🟢 Low Priority</option>
+          <option value="Medium" selected>🟡 Medium Priority</option>
+          <option value="High">🔴 High Priority</option>
+        </select>
+      </div>
+      <button id="addBtn" onclick="saveTask()">Add Task +</button>
+      <button id="cancelEditBtn" onclick="cancelEdit()" style="display:none;">Cancel Edit</button>
+      <p id="errorMsg"></p>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+      <span>Total: <b id="totalCount">0</b></span>
+      <span>Pending: <b id="pendingCount">0</b></span>
+      <span>Completed: <b id="completedCount">0</b></span>
+      <button onclick="clearAll()">Clear All 🗑️</button>
+    </div>
+
+    <!-- PENDING TASKS -->
+    <h2>⏳ Pending Tasks (<span id="pendingTitleCount">0</span>)</h2>
+    <ul id="pendingList"></ul>
+    <p id="emptyPending" class="empty">No pending tasks. Add one above! 👆</p>
+
+    <!-- COMPLETED TASKS -->
+    <h2>✅ Completed Tasks (<span id="completedTitleCount">0</span>)</h2>
+    <ul id="completedList"></ul>
+    <p id="emptyCompleted" class="empty">No completed tasks yet.</p>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Ankul Patel | OIBSIP WebDev L2 Task 3 - To-Do Web App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

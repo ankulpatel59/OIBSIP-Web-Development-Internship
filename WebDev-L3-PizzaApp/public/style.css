@@ -1,0 +1,13 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',sans-serif; }
+body { background:#fff8f0; }
+header { background:#d32f2f; color:white; padding:15px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; position:sticky; top:0; }
+header button { background:white; border:none; padding:8px 14px; border-radius:20px; cursor:pointer; font-weight:bold; margin-left:5px; }
+.card { max-width:900px; margin:20px auto; background:white; padding:25px; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.08); }
+.card input { display:block; width:100%; padding:11px; margin:8px 0; border:2px solid #ddd; border-radius:10px; }
+.card button { background:#d32f2f; color:white; border:none; padding:11px 18px; border-radius:10px; cursor:pointer; margin:5px 5px 5px 0; font-weight:bold; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:15px; }
+.pizza-card { border:1px solid #eee; padding:15px; border-radius:12px; text-align:center; }
+.order { border:1px solid #eee; padding:12px; border-radius:10px; margin:10px 0; }
+.status { background:#e8f5e9; padding:3px 10px; border-radius:15px; font-weight:bold; }
+.modal { position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; }
+.modal-box { background:white; padding:30px; border-radius:15px; text-align:center; }

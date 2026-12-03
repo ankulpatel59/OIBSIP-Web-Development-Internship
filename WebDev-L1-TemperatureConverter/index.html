@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter - Ankul Patel</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌡️ Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius, Fahrenheit & Kelvin</p>
+
+    <!-- INPUT -->
+    <label for="tempInput">Enter Temperature Value:</label>
+    <input type="text" id="tempInput" placeholder="e.g. 100" oninput="validateInput()">
+    <p id="errorMsg" class="error"></p>
+
+    <!-- INPUT UNIT -->
+    <label>From Unit:</label>
+    <div class="radio-group">
+      <label><input type="radio" name="fromUnit" value="celsius" checked> Celsius (°C)</label>
+      <label><input type="radio" name="fromUnit" value="fahrenheit"> Fahrenheit (°F)</label>
+      <label><input type="radio" name="fromUnit" value="kelvin"> Kelvin (K)</label>
+    </div>
+
+    <!-- OUTPUT UNIT -->
+    <label for="toUnit">Convert To:</label>
+    <select id="toUnit">
+      <option value="all">All Units (Show All)</option>
+      <option value="celsius">Celsius (°C)</option>
+      <option value="fahrenheit">Fahrenheit (°F)</option>
+      <option value="kelvin">Kelvin (K)</option>
+    </select>
+
+    <!-- CONVERT BUTTON -->
+    <button class="convert-btn" onclick="convertTemp()">Convert →</button>
+    <button class="reset-btn" onclick="resetAll()">Reset</button>
+
+    <!-- RESULT -->
+    <div class="result-box" id="resultBox" style="display:none;">
+      <h3>Result:</h3>
+      <p id="mainResult"></p>
+      <div id="allResults"></div>
+      <p id="formulaUsed"></p>
+    </div>
+
+    <!-- FORMULA INFO -->
+    <div class="info">
+      <h4>Formulas Used:</h4>
+      <p><b>C to F:</b> (C × 9/5) + 32</p>
+      <p><b>F to C:</b> (F - 32) × 5/9</p>
+      <p><b>C to K:</b> C + 273.15</p>
+      <p><b>K to C:</b> K - 273.15</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Ankul Patel | OIBSIP WebDev L1 Task 3 - Temperature Converter</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
